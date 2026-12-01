@@ -1,4 +1,5 @@
 import React from "react";
+import SEO from "../components/SEO";
 
 /* ── DADOS: troque o que estiver em [COLCHETES] pelos dados reais ── */
 const WHATSAPP_NUMBER = "5518996836060";
@@ -25,17 +26,23 @@ const MAPA_SRC =
 
 export default function SobreRM() {
   return (
-    <section
-      id="sobre-a-rm"
-      aria-labelledby="rm-sobre-titulo"
-      style={{
-        backgroundColor: "#0F1B33",
-        backgroundImage:
-          "radial-gradient(ellipse 70% 80% at 90% 40%, rgba(13,100,200,0.2) 0%, transparent 60%)",
-        padding: "96px 24px",
-      }}
-    >
-      <style>{`
+    <>
+      <SEO
+        title="Sobre a RM | RM Consultoria Imobiliária"
+        description="Conheça a RM Consultoria Imobiliária: correspondente bancária CAIXA com sede em Araçatuba (SP), liderada por Renata Maia. Orientação em consórcio, financiamento e construção para todo o Brasil."
+        canonical="https://rmconsultoriaimobiliaria.com.br/sobre-a-rm"
+      />
+      <section
+        id="sobre-a-rm"
+        aria-labelledby="rm-sobre-titulo"
+        style={{
+          backgroundColor: "#0F1B33",
+          backgroundImage:
+            "radial-gradient(ellipse 70% 80% at 90% 40%, rgba(13,100,200,0.2) 0%, transparent 60%)",
+          padding: "96px 24px",
+        }}
+      >
+        <style>{`
         .rm-intro { grid-template-columns: 1.1fr 0.9fr; }
         .rm-contato { grid-template-columns: 0.8fr 1.2fr; }
         .rm-link { color: #ffffff; text-decoration: none; }
@@ -53,221 +60,222 @@ export default function SobreRM() {
         }
       `}</style>
 
-      <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-        {/* ── INTRO + LINHA DO TEMPO ── */}
-        <div
-          className="rm-intro"
-          style={{
-            display: "grid",
-            gap: "48px 72px",
-            alignItems: "start",
-          }}
-        >
-          <div>
-            <SectionLabel>Sobre a RM</SectionLabel>
-            <h2
-              id="rm-sobre-titulo"
-              style={{
-                fontFamily: '"DM Serif Display", serif',
-                fontWeight: 400,
-                fontSize: "clamp(30px, 4.5vw, 46px)",
-                color: "#ffffff",
-                lineHeight: 1.12,
-                letterSpacing: "-0.5px",
-                marginBottom: 28,
-              }}
-            >
-              Crédito imobiliário com{" "}
-              <em style={{ color: "#C9974B", fontStyle: "italic" }}>
-                gente de verdade
-              </em>{" "}
-              do outro lado
-            </h2>
-
-            <p style={paragraph}>
-              A RM Consultoria Imobiliária nasceu em Araçatuba (SP) da
-              experiência de Renata Maia no mercado de crédito imobiliário. Ao
-              longo dos anos, Renata viu de perto como o excesso de jargão e a
-              falta de orientação fazem muita gente adiar ou desistir do imóvel
-              próprio.
-            </p>
-            <p style={paragraph}>
-              Por isso a RM trabalha de outro jeito: entende o projeto de cada
-              cliente, mapeia as opções de consórcio, financiamento e crédito
-              para construção, e apresenta simulações claras para comparar. Como
-              correspondente bancária CAIXA, a RM acompanha cada etapa, da
-              primeira conversa à assinatura.
-            </p>
-            <p style={{ ...paragraph, marginBottom: 0 }}>
-              Hoje, a partir de Araçatuba, a RM atende clientes em todo o
-              Brasil, sempre com atendimento humano e sem compromisso.
-            </p>
-          </div>
-
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          {/* ── INTRO + LINHA DO TEMPO ── */}
           <div
-            className="rm-linha"
+            className="rm-intro"
             style={{
-              borderLeft: "2px solid #C9974B",
-              paddingLeft: 28,
               display: "grid",
-              gap: 32,
-              marginTop: 8,
+              gap: "48px 72px",
+              alignItems: "start",
             }}
           >
-            <Marco
-              valor={ANO_INICIO}
-              legenda="Início da atuação em crédito imobiliário"
-            />
-            <Marco valor="+500" legenda="Clientes orientados" />
-            <Marco
-              valor="Brasil"
-              legenda="Atendimento online para todo o país"
-            />
-          </div>
-        </div>
+            <div>
+              <SectionLabel>Sobre a RM</SectionLabel>
+              <h2
+                id="rm-sobre-titulo"
+                style={{
+                  fontFamily: '"DM Serif Display", serif',
+                  fontWeight: 400,
+                  fontSize: "clamp(30px, 4.5vw, 46px)",
+                  color: "#ffffff",
+                  lineHeight: 1.12,
+                  letterSpacing: "-0.5px",
+                  marginBottom: 28,
+                }}
+              >
+                Crédito imobiliário com{" "}
+                <em style={{ color: "#C9974B", fontStyle: "italic" }}>
+                  gente de verdade
+                </em>{" "}
+                do outro lado
+              </h2>
 
-        {/* ── CONTATO + MAPA ── */}
-        <div
-          className="rm-contato"
-          style={{
-            marginTop: 72,
-            display: "grid",
-            gap: 28,
-            alignItems: "stretch",
-          }}
-        >
-          <div
-            style={{
-              backgroundColor: "#ffffff",
-              border: "1px solid rgba(15,27,51,0.1)",
-              borderRadius: 16,
-              padding: 32,
-              display: "flex",
-              flexDirection: "column",
-              gap: 22,
-            }}
-          >
-            <h3
+              <p style={paragraph}>
+                A RM Consultoria Imobiliária nasceu em Araçatuba (SP) da
+                experiência de Renata Maia no mercado de crédito imobiliário. Ao
+                longo dos anos, Renata viu de perto como o excesso de jargão e a
+                falta de orientação fazem muita gente adiar ou desistir do
+                imóvel próprio.
+              </p>
+              <p style={paragraph}>
+                Por isso a RM trabalha de outro jeito: entende o projeto de cada
+                cliente, mapeia as opções de consórcio, financiamento e crédito
+                para construção, e apresenta simulações claras para comparar.
+                Como correspondente bancária CAIXA, a RM acompanha cada etapa,
+                da primeira conversa à assinatura.
+              </p>
+              <p style={{ ...paragraph, marginBottom: 0 }}>
+                Hoje, a partir de Araçatuba, a RM atende clientes em todo o
+                Brasil, sempre com atendimento humano e sem compromisso.
+              </p>
+            </div>
+
+            <div
+              className="rm-linha"
               style={{
-                fontFamily: "Fraunces, serif",
-                fontWeight: 700,
-                fontSize: 22,
-                color: "#111827",
-                margin: 0,
+                borderLeft: "2px solid #C9974B",
+                paddingLeft: 28,
+                display: "grid",
+                gap: 32,
+                marginTop: 8,
               }}
             >
-              Fale com a RM
-            </h3>
+              <Marco
+                valor={ANO_INICIO}
+                legenda="Início da atuação em crédito imobiliário"
+              />
+              <Marco valor="+500" legenda="Clientes orientados" />
+              <Marco
+                valor="Brasil"
+                legenda="Atendimento online para todo o país"
+              />
+            </div>
+          </div>
 
-            <ContatoItem
-              icon={
-                <>
-                  <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
-                  <circle cx="12" cy="9.5" r="2.5" />
-                </>
-              }
-              legenda={CONTATO.cidade}
+          {/* ── CONTATO + MAPA ── */}
+          <div
+            className="rm-contato"
+            style={{
+              marginTop: 72,
+              display: "grid",
+              gap: 28,
+              alignItems: "stretch",
+            }}
+          >
+            <div
+              style={{
+                backgroundColor: "#ffffff",
+                border: "1px solid rgba(15,27,51,0.1)",
+                borderRadius: 16,
+                padding: 32,
+                display: "flex",
+                flexDirection: "column",
+                gap: 22,
+              }}
             >
-              {CONTATO.endereco}
-            </ContatoItem>
+              <h3
+                style={{
+                  fontFamily: "Fraunces, serif",
+                  fontWeight: 700,
+                  fontSize: 22,
+                  color: "#111827",
+                  margin: 0,
+                }}
+              >
+                Fale com a RM
+              </h3>
 
-            <ContatoItem
-              icon={
-                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
-              }
-              legenda="Telefone e WhatsApp"
-            >
+              <ContatoItem
+                icon={
+                  <>
+                    <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+                    <circle cx="12" cy="9.5" r="2.5" />
+                  </>
+                }
+                legenda={CONTATO.cidade}
+              >
+                {CONTATO.endereco}
+              </ContatoItem>
+
+              <ContatoItem
+                icon={
+                  <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+                }
+                legenda="Telefone e WhatsApp"
+              >
+                <a
+                  className="rm-link-dark"
+                  href={CONTATO.telefoneHref}
+                  style={linkDark}
+                >
+                  {CONTATO.telefoneLabel}
+                </a>
+              </ContatoItem>
+
+              <ContatoItem
+                icon={
+                  <>
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </>
+                }
+                legenda="E-mail"
+              >
+                <a href={`mailto:${CONTATO.email}`} style={linkDark}>
+                  {CONTATO.email}
+                </a>
+              </ContatoItem>
+
+              <ContatoItem
+                icon={
+                  <>
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </>
+                }
+                legenda="Atendimento online em todo o Brasil"
+              >
+                {CONTATO.horario}
+              </ContatoItem>
+
               <a
-                className="rm-link-dark"
-                href={CONTATO.telefoneHref}
-                style={linkDark}
+                className="rm-cta btn-lift"
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ ...btnPrimary, marginTop: "auto" }}
               >
-                {CONTATO.telefoneLabel}
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2z"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M17.87 16.09c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.3-.29.46-.15.17-.31.37-.44.5-.14.14-.29.29-.13.58.16.29.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.25 1.38.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"
+                    fill="currentColor"
+                  />
+                </svg>
+                Falar com a RM no WhatsApp
               </a>
-            </ContatoItem>
+            </div>
 
-            <ContatoItem
-              icon={
-                <>
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="m3 7 9 6 9-6" />
-                </>
-              }
-              legenda="E-mail"
-            >
-              <a href={`mailto:${CONTATO.email}`} style={linkDark}>
-                {CONTATO.email}
-              </a>
-            </ContatoItem>
-
-            <ContatoItem
-              icon={
-                <>
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 7v5l3 2" />
-                </>
-              }
-              legenda="Atendimento online em todo o Brasil"
-            >
-              {CONTATO.horario}
-            </ContatoItem>
-
-            <a
-              className="rm-cta btn-lift"
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ ...btnPrimary, marginTop: "auto" }}
-            >
-              <svg
-                width="28"
-                height="28"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path
-                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2z"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M17.87 16.09c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.3-.29.46-.15.17-.31.37-.44.5-.14.14-.29.29-.13.58.16.29.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.25 1.38.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.68-.17 1.36z"
-                  fill="currentColor"
-                />
-              </svg>
-              Falar com a RM no WhatsApp
-            </a>
-          </div>
-
-          <div
-            style={{
-              borderRadius: 16,
-              overflow: "hidden",
-              minHeight: 380,
-              backgroundColor: "#e8f0fa",
-            }}
-          >
-            <iframe
-              title="Localização da RM Consultoria Imobiliária em Araçatuba, SP"
-              src={MAPA_SRC}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
+            <div
               style={{
-                width: "100%",
-                height: "100%",
+                borderRadius: 16,
+                overflow: "hidden",
                 minHeight: 380,
-                border: 0,
-                display: "block",
+                backgroundColor: "#e8f0fa",
               }}
-            />
+            >
+              <iframe
+                title="Localização da RM Consultoria Imobiliária em Araçatuba, SP"
+                src={MAPA_SRC}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  minHeight: 380,
+                  border: 0,
+                  display: "block",
+                }}
+              />
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
 

@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import fotoRenata from "../assets/photos/fotoRenata.png";
+import fotoRenata from "../assets/photos/fotoRenata.webp";
 import SEO from "../components/SEO";
 import Carousel from "../components/Carousel";
 const WHATSAPP = "https://wa.me/5518996836060";
