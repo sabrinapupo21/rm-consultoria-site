@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const WHATSAPP = "https://wa.me/5518997252891";
+const WHATSAPP = "https://wa.me/5518996836060";
 const INSTAGRAM = "https://instagram.com/renata_maia_cca";
 
 export default function Footer() {

@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 import Home from "./pages/Home";
+import SobreNos from "./pages/SobreNos";
 import Consorcio from "./pages/Consorcio";
 import FinanciamentoImobiliario from "./pages/FinanciamentoImobiliario";
 import FinanciamentoConstrucao from "./pages/FinanciamentoConstrucao";
@@ -24,6 +25,7 @@ export default function App() {
       <main className="page-enter">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/sobre-a-rm" element={<SobreNos />} />
           <Route path="/consorcio-imobiliario" element={<Consorcio />} />
           <Route
             path="/financiamento-imobiliario"

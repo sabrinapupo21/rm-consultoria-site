@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const WHATSAPP = "https://wa.me/5518997252891";
+const WHATSAPP = "https://wa.me/5518996836060";
 
 export default function WhatsAppButton() {
   const [hovered, setHovered] = useState(false);

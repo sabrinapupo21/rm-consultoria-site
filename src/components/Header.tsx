@@ -3,13 +3,14 @@ import { Link, useLocation } from "react-router-dom";
 import logoRM from "../assets/logos/logo-rm-consultoria-dark.svg";
 import logoCaixaAqui from "../assets/logos/logo-caixa-aqui.svg";
 
-const WHATSAPP = "https://wa.me/5518997252891";
+const WHATSAPP = "https://wa.me/5518996836060";
 
 const navLinks = [
   { label: "Início", to: "/" },
   { label: "Consórcio", to: "/consorcio-imobiliario" },
   { label: "Financiamento", to: "/financiamento-imobiliario" },
   { label: "Construção", to: "/financiamento-construcao" },
+  { label: "Sobre a RM", to: "/sobre-a-rm" },
 ];
 
 export default function Header() {

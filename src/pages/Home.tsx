@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import fotoRenata from "../assets/photos/fotoRenata.png";
 import SEO from "../components/SEO";
 import Carousel from "../components/Carousel";
-const WHATSAPP = "https://wa.me/5518997252891";
+const WHATSAPP = "https://wa.me/5518996836060";
 
 export default function Home() {
   return (

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import SEO from "../components/SEO";
-const WHATSAPP_CONSORCIO = "https://wa.me/5518997252891";
+const WHATSAPP_CONSORCIO = "https://wa.me/5518996836060";
 
 export default function Consorcio() {
   return (
@@ -174,7 +174,7 @@ export default function Consorcio() {
       {/* ── CONSÓRCIO DESTAQUE ── */}
       <section
         style={{
-          backgroundColor: "#0F1B33",
+          backgroundColor: "#FFFFFF",
           padding: "96px 24px",
           backgroundImage:
             "radial-gradient(ellipse 70% 90% at 100% 50%, rgba(201,151,75,0.08) 0%, transparent 60%)",
@@ -198,7 +198,7 @@ export default function Consorcio() {
                 fontFamily: "Fraunces, serif",
                 fontWeight: 700,
                 fontSize: "clamp(28px, 4vw, 44px)",
-                color: "#ffffff",
+                color: "#111827",
                 lineHeight: 1.15,
                 letterSpacing: "-0.8px",
                 marginBottom: 20,
@@ -210,7 +210,7 @@ export default function Consorcio() {
               style={{
                 fontFamily: "Inter, sans-serif",
                 fontSize: 17,
-                color: "rgba(255,255,255,0.75)",
+                color: "#4B5563",
                 lineHeight: 1.7,
                 marginBottom: 32,
               }}
@@ -264,7 +264,7 @@ export default function Consorcio() {
                     style={{
                       fontFamily: "Inter, sans-serif",
                       fontSize: 16,
-                      color: "rgba(255,255,255,0.85)",
+                      color: "#4B5563",
                     }}
                   >
                     {item}
@@ -277,7 +277,7 @@ export default function Consorcio() {
           {/* Stats card */}
           <div
             style={{
-              backgroundColor: "rgba(255,255,255,0.07)",
+              backgroundColor: "#F8F7F4",
               border: "1px solid rgba(255,255,255,0.12)",
               borderRadius: 20,
               padding: 40,
@@ -335,7 +335,7 @@ export default function Consorcio() {
                       style={{
                         fontFamily: "Inter, sans-serif",
                         fontSize: 13,
-                        color: "rgba(255,255,255,0.7)",
+                        color: "#4B5563",
                         marginBottom: 4,
                       }}
                     >
@@ -345,7 +345,7 @@ export default function Consorcio() {
                       style={{
                         fontFamily: "Inter, sans-serif",
                         fontSize: 12,
-                        color: "rgba(255,255,255,0.6)",
+                        color: "#4B5563",
                       }}
                     >
                       {stat.sub}
