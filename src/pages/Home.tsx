@@ -108,6 +108,7 @@ export default function Home() {
                   href={WHATSAPP}
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="btn-lift"
                   style={btnPrimary}
                 >
                   <svg
@@ -137,7 +138,7 @@ export default function Home() {
             </div>
 
             {/* Right: hero image */}
-            <div style={{ position: "relative" }}>
+            <div className="photo-frame" style={{ position: "relative" }}>
               <div
                 style={{
                   borderRadius: 20,
@@ -163,6 +164,7 @@ export default function Home() {
               </div>
               {/* Floating badge */}
               <div
+                className="float-badge"
                 style={{
                   position: "absolute",
                   bottom: 28,
@@ -275,6 +277,7 @@ export default function Home() {
               href={WHATSAPP}
               target="_blank"
               rel="noopener noreferrer"
+              className="btn-lift"
               style={btnPrimary}
             >
               <svg
@@ -406,7 +409,11 @@ export default function Home() {
               ))}
             </div>
 
-            <Link to="/consorcio-imobiliario" style={btnAmber}>
+            <Link
+              to="/consorcio-imobiliario"
+              className="btn-lift"
+              style={btnAmber}
+            >
               Conhecer consórcio →
             </Link>
           </div>
@@ -542,7 +549,11 @@ export default function Home() {
                 marginTop: 32,
               }}
             >
-              <Link to="/financiamento-imobiliario" style={btnAmber}>
+              <Link
+                to="/financiamento-imobiliario"
+                className="btn-lift"
+                style={btnAmber}
+              >
                 Conhecer financiamento →
               </Link>
             </div>
@@ -590,7 +601,11 @@ export default function Home() {
               completa — incluindo a compra do terreno para quem ainda não tem.
             </p>
             <div style={{ marginTop: 32 }}>
-              <Link to="/financiamento-construcao" style={btnAmber}>
+              <Link
+                to="/financiamento-construcao"
+                className="btn-lift"
+                style={btnAmber}
+              >
                 Conhecer financiamento para construção →
               </Link>
             </div>
@@ -625,7 +640,12 @@ export default function Home() {
         }}
       >
         <div style={{ maxWidth: 720, margin: "0 auto", textAlign: "center" }}>
-          <div style={{ fontSize: 40, marginBottom: 20 }}>🤔</div>
+          <div
+            className="icon-badge icon-badge--lg"
+            style={{ fontSize: 40, marginBottom: 20 }}
+          >
+            🤔
+          </div>
           <h2
             style={{
               fontFamily: "Fraunces, serif",
@@ -656,6 +676,7 @@ export default function Home() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
+            className="btn-lift"
             style={btnPrimary}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
@@ -693,6 +714,7 @@ export default function Home() {
               gap: 32,
               position: "relative",
             }}
+            className="steps-line"
           >
             {[
               {
@@ -718,6 +740,7 @@ export default function Home() {
             ].map((item) => (
               <div key={item.step} style={{ textAlign: "center" }}>
                 <div
+                  className="step-circle"
                   style={{
                     width: 64,
                     height: 64,
@@ -788,6 +811,7 @@ export default function Home() {
           className="split-grid"
         >
           <div
+            className="photo-frame-shadow"
             style={{
               borderRadius: 20,
               overflow: "hidden",
@@ -877,6 +901,7 @@ export default function Home() {
               href={WHATSAPP}
               target="_blank"
               rel="noopener noreferrer"
+              className="btn-lift"
               style={btnPrimary}
             >
               <svg
@@ -1039,7 +1064,12 @@ export default function Home() {
         }}
       >
         <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <div style={{ fontSize: 40, marginBottom: 20 }}>🏡</div>
+          <div
+            className="icon-badge icon-badge--lg"
+            style={{ fontSize: 40, marginBottom: 20 }}
+          >
+            🏡
+          </div>
           <h2
             style={{
               fontFamily: "Fraunces, serif",
@@ -1077,6 +1107,7 @@ export default function Home() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
+            className="btn-lift"
             style={btnPrimary}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
@@ -1170,20 +1201,13 @@ function SolutionCard({
         padding: 36,
         display: "flex",
         flexDirection: "column",
-        transition: "transform 0.2s, box-shadow 0.2s",
         cursor: "default",
       }}
-      onMouseEnter={(e) => {
-        (e.currentTarget as HTMLElement).style.transform = "translateY(-4px)";
-        (e.currentTarget as HTMLElement).style.boxShadow =
-          "0 16px 40px rgba(15,27,51,0.15)";
-      }}
-      onMouseLeave={(e) => {
-        (e.currentTarget as HTMLElement).style.transform = "translateY(0)";
-        (e.currentTarget as HTMLElement).style.boxShadow = "none";
-      }}
+      className={highlight ? "card-hover card-hover--dark" : "card-hover"}
     >
-      <div style={{ fontSize: 36, marginBottom: 20 }}>{emoji}</div>
+      <div className="icon-badge" style={{ fontSize: 36, marginBottom: 24 }}>
+        {emoji}
+      </div>
       <h3
         style={{
           fontFamily: "Fraunces, serif",
@@ -1210,6 +1234,7 @@ function SolutionCard({
       </p>
       <Link
         to={link}
+        className="card-link"
         style={{
           fontFamily: "Inter, sans-serif",
           fontWeight: 600,
@@ -1241,6 +1266,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
           }}
         >
           <button
+            className="faq-q"
             onClick={() => setOpenIdx(openIdx === i ? null : i)}
             style={{
               width: "100%",
@@ -1288,6 +1314,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
           </button>
           {openIdx === i && (
             <p
+              className="faq-a"
               style={{
                 fontFamily: "Inter, sans-serif",
                 fontSize: 16,

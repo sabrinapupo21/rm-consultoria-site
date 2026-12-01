@@ -67,6 +67,7 @@ export default function FinanciamentoImobiliario() {
                 href={WHATSAPP}
                 target="_blank"
                 rel="noopener noreferrer"
+                className="btn-lift"
                 style={btnPrimary}
               >
                 <svg
@@ -244,8 +245,12 @@ export default function FinanciamentoImobiliario() {
                   borderRadius: 16,
                   padding: 32,
                 }}
+                className="card-hover"
               >
-                <div style={{ fontSize: 32, marginBottom: 18 }}>
+                <div
+                  className="icon-badge"
+                  style={{ fontSize: 32, marginBottom: 20 }}
+                >
                   {card.icon}
                 </div>
                 <h3
@@ -365,6 +370,7 @@ export default function FinanciamentoImobiliario() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
+            className="btn-lift"
             style={btnPrimary}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
@@ -417,6 +423,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
       {items.map((item, i) => (
         <div key={i} style={{ borderBottom: "1px solid rgba(15,27,51,0.1)" }}>
           <button
+            className="faq-q"
             onClick={() => setOpenIdx(openIdx === i ? null : i)}
             style={{
               width: "100%",
@@ -464,6 +471,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
           </button>
           {openIdx === i && (
             <p
+              className="faq-a"
               style={{
                 fontFamily: "Inter, sans-serif",
                 fontSize: 16,

@@ -77,6 +77,7 @@ export default function Consorcio() {
                   href={WHATSAPP_CONSORCIO}
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="btn-lift"
                   style={btnPrimary}
                 >
                   {" "}
@@ -541,8 +542,12 @@ export default function Consorcio() {
                   borderRadius: 16,
                   padding: "28px 28px",
                 }}
+                className="card-hover card-hover--dark"
               >
-                <div style={{ fontSize: 32, marginBottom: 16 }}>
+                <div
+                  className="icon-badge icon-badge--dark"
+                  style={{ fontSize: 32, marginBottom: 18 }}
+                >
                   {item.icon}
                 </div>
                 <h3
@@ -657,6 +662,7 @@ export default function Consorcio() {
             href={WHATSAPP_CONSORCIO}
             target="_blank"
             rel="noopener noreferrer"
+            className="btn-lift"
             style={btnPrimary}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
@@ -715,6 +721,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
       {items.map((item, i) => (
         <div key={i} style={{ borderBottom: "1px solid rgba(15,27,51,0.1)" }}>
           <button
+            className="faq-q"
             onClick={() => setOpenIdx(openIdx === i ? null : i)}
             style={{
               width: "100%",
@@ -762,6 +769,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
           </button>
           {openIdx === i && (
             <p
+              className="faq-a"
               style={{
                 fontFamily: "Inter, sans-serif",
                 fontSize: 16,

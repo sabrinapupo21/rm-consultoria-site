@@ -213,7 +213,7 @@ export default function SobreRM() {
             </ContatoItem>
 
             <a
-              className="rm-cta"
+              className="rm-cta btn-lift"
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"

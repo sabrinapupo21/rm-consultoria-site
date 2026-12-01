@@ -1,0 +1,307 @@
+/* ──────────────────────────────────────────────────────────────
+   Acabamento visual do site
+   Ajustes sutis de estética: animações ao rolar a página,
+   efeitos ao passar o mouse e pequenos detalhes. As cores e a
+   identidade do site continuam as mesmas.
+   Para desligar tudo, remova a linha `import "./polish.css";`
+   do arquivo src/main.tsx.
+   ────────────────────────────────────────────────────────────── */
+
+:root {
+  --rm-navy: #0f1b33;
+  --rm-gold: #c9974b;
+  --rm-gold-soft: rgba(201, 151, 75, 0.12);
+  --rm-gold-line: rgba(201, 151, 75, 0.45);
+  --rm-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Texto ─────────────────────────────────────────────────── */
+
+/* Títulos quebram em linhas mais equilibradas e parágrafos
+   evitam deixar uma palavra sozinha na última linha */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Texto selecionado em dourado claro */
+::selection {
+  background: rgba(201, 151, 75, 0.28);
+  color: var(--rm-navy);
+}
+
+/* Contorno visível para quem navega pelo teclado */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--rm-gold);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ── Botões ────────────────────────────────────────────────── */
+
+.btn-lift {
+  transition:
+    transform 0.25s var(--rm-ease),
+    box-shadow 0.25s var(--rm-ease),
+    filter 0.25s ease !important;
+}
+.btn-lift:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 12px 24px -10px rgba(15, 27, 51, 0.45) !important;
+}
+.btn-lift:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(15, 27, 51, 0.25) !important;
+}
+
+/* ── Cartões ───────────────────────────────────────────────── */
+
+.card-hover {
+  position: relative;
+  transition:
+    transform 0.35s var(--rm-ease),
+    box-shadow 0.35s var(--rm-ease),
+    border-color 0.35s ease,
+    background-color 0.35s ease !important;
+}
+/* Fio dourado que aparece no topo do cartão */
+.card-hover::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background: var(--rm-gold);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.4s var(--rm-ease);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  border-color: var(--rm-gold-line) !important;
+  box-shadow:
+    0 1px 2px rgba(15, 27, 51, 0.04),
+    0 18px 40px -12px rgba(15, 27, 51, 0.18) !important;
+}
+.card-hover:hover::before {
+  transform: scaleX(1);
+}
+
+/* Cartões sobre fundo azul-escuro */
+.card-hover--dark:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Seta dos links "Conheça..." anda um pouquinho no hover */
+.card-hover .card-link {
+  transition:
+    gap 0.3s var(--rm-ease),
+    color 0.2s ease;
+}
+.card-hover:hover .card-link {
+  gap: 10px !important;
+}
+
+/* ── Ícones em selo dourado ────────────────────────────────── */
+
+.icon-badge {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  font-size: 28px !important;
+  line-height: 1;
+  background: var(--rm-gold-soft);
+  box-shadow: inset 0 0 0 1px rgba(201, 151, 75, 0.22);
+  transition:
+    transform 0.35s var(--rm-ease),
+    background-color 0.35s ease;
+}
+.icon-badge--lg {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  font-size: 36px !important;
+}
+.icon-badge--dark {
+  background: rgba(201, 151, 75, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(201, 151, 75, 0.3);
+}
+.card-hover:hover .icon-badge {
+  transform: scale(1.06) rotate(-3deg);
+  background-color: rgba(201, 151, 75, 0.2);
+}
+
+/* ── Fotos ─────────────────────────────────────────────────── */
+
+/* Moldura dourada deslocada atrás da foto principal */
+.photo-frame {
+  isolation: isolate;
+}
+.photo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translate(18px, 18px);
+  border: 1.5px solid var(--rm-gold-line);
+  border-radius: 20px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Mesma moldura para fotos com cantos recortados (via sombra) */
+.photo-frame-shadow {
+  box-shadow:
+    18px 18px 0 -1.5px #f8f7f4,
+    18px 18px 0 0 var(--rm-gold-line);
+}
+
+@media (max-width: 640px) {
+  .photo-frame::before {
+    transform: translate(10px, 10px);
+  }
+  .photo-frame-shadow {
+    box-shadow:
+      10px 10px 0 -1.5px #f8f7f4,
+      10px 10px 0 0 var(--rm-gold-line);
+  }
+}
+
+/* Selo "+500 clientes" flutuando de leve */
+.float-badge {
+  animation: rm-float 6s ease-in-out infinite;
+}
+@keyframes rm-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* ── "Como a RM trabalha": linha ligando as etapas ─────────── */
+
+.steps-line::before {
+  content: "";
+  position: absolute;
+  top: 32px;
+  left: 12.5%;
+  right: 12.5%;
+  border-top: 2px dashed rgba(201, 151, 75, 0.4);
+  z-index: 0;
+}
+.steps-line .step-circle {
+  position: relative;
+  z-index: 1;
+  transition:
+    transform 0.35s var(--rm-ease),
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+.steps-line > div:hover .step-circle {
+  transform: translateY(-4px);
+  border-color: var(--rm-gold) !important;
+  background-color: #fdf6ea !important;
+}
+@media (max-width: 1000px) {
+  .steps-line::before {
+    display: none;
+  }
+}
+
+/* ── Perguntas frequentes ──────────────────────────────────── */
+
+.faq-q > span:first-child {
+  transition: color 0.2s ease;
+}
+.faq-q:hover > span:first-child {
+  color: var(--rm-gold) !important;
+}
+.faq-q > span:last-child {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.3s var(--rm-ease) !important;
+}
+.faq-q:hover > span:last-child {
+  transform: rotate(90deg);
+}
+.faq-a {
+  animation: rm-faq-open 0.35s var(--rm-ease);
+}
+@keyframes rm-faq-open {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Rodapé ────────────────────────────────────────────────── */
+
+footer a {
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+footer a:hover {
+  color: var(--rm-gold) !important;
+}
+
+/* ── Aparecer ao rolar a página ────────────────────────────── */
+
+/* Usa "animation" + "translate" para não brigar com os efeitos
+   de hover, que usam "transform" */
+.reveal:not(.is-visible) {
+  opacity: 0;
+}
+.reveal.is-visible {
+  animation: rm-reveal 0.8s var(--rm-ease) both;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+@keyframes rm-reveal {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Quem prefere menos movimento (configuração do sistema)
+   vê tudo parado, sem animações */
+@media (prefers-reduced-motion: reduce) {
+  .reveal:not(.is-visible) {
+    opacity: 1;
+  }
+  .reveal.is-visible,
+  .float-badge,
+  .faq-a {
+    animation: none;
+  }
+  .btn-lift:hover,
+  .card-hover:hover,
+  .card-hover:hover .icon-badge,
+  .steps-line > div:hover .step-circle {
+    transform: none;
+  }
+}

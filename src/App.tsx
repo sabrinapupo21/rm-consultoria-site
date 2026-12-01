@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
+import ScrollReveal from "./components/ScrollReveal";
 import Home from "./pages/Home";
 import SobreNos from "./pages/SobreNos";
 import Consorcio from "./pages/Consorcio";
@@ -21,6 +22,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <ScrollReveal />
       <Header />
       <main className="page-enter">
         <Routes>

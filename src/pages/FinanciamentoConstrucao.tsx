@@ -75,6 +75,7 @@ export default function FinanciamentoConstrucao() {
                 href={WHATSAPP}
                 target="_blank"
                 rel="noopener noreferrer"
+                className="btn-lift"
                 style={btnPrimary}
               >
                 <svg
@@ -179,21 +180,13 @@ export default function FinanciamentoConstrucao() {
                   border: "1px solid rgba(13,69,131,0.1)",
                   borderRadius: 16,
                   padding: 32,
-                  transition: "transform 0.2s, box-shadow 0.2s",
                 }}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.transform =
-                    "translateY(-4px)";
-                  (e.currentTarget as HTMLElement).style.boxShadow =
-                    "0 12px 32px rgba(13,69,131,0.12)";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.transform =
-                    "translateY(0)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "none";
-                }}
+                className="card-hover"
               >
-                <div style={{ fontSize: 36, marginBottom: 18 }}>
+                <div
+                  className="icon-badge"
+                  style={{ fontSize: 36, marginBottom: 20 }}
+                >
                   {card.icon}
                 </div>
                 <h3
@@ -430,7 +423,12 @@ export default function FinanciamentoConstrucao() {
         }}
       >
         <div style={{ maxWidth: 560, margin: "0 auto" }}>
-          <div style={{ fontSize: 40, marginBottom: 20 }}>🏗️</div>
+          <div
+            className="icon-badge icon-badge--lg icon-badge--dark"
+            style={{ fontSize: 40, marginBottom: 20 }}
+          >
+            🏗️
+          </div>
           <h2
             style={{
               fontFamily: "Fraunces, serif",
@@ -458,6 +456,7 @@ export default function FinanciamentoConstrucao() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
+            className="btn-lift"
             style={btnPrimaryLarge}
           >
             <svg
@@ -519,6 +518,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
       {items.map((item, i) => (
         <div key={i} style={{ borderBottom: "1px solid rgba(13,69,131,0.1)" }}>
           <button
+            className="faq-q"
             onClick={() => setOpenIdx(openIdx === i ? null : i)}
             style={{
               width: "100%",
@@ -566,6 +566,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
           </button>
           {openIdx === i && (
             <p
+              className="faq-a"
               style={{
                 fontFamily: "Outfit, sans-serif",
                 fontSize: 16,
