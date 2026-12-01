@@ -7,7 +7,13 @@
     <priority>1.0</priority>
   </url>
 
+ <url>
+    <loc>https://rmconsultoriaimobiliaria.com.br/sobre-a-rm</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
+  
     <loc>https://rmconsultoriaimobiliaria.com.br/consorcio-imobiliario</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

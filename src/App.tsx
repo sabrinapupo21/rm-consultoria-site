@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -26,6 +26,10 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/sobre-a-rm" element={<SobreNos />} />
+          <Route
+            path="/sobre-nos"
+            element={<Navigate to="/sobre-a-rm" replace />}
+          />
           <Route path="/consorcio-imobiliario" element={<Consorcio />} />
           <Route
             path="/financiamento-imobiliario"
