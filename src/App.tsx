@@ -9,6 +9,7 @@ import SobreNos from "./pages/SobreNos";
 import Consorcio from "./pages/Consorcio";
 import FinanciamentoImobiliario from "./pages/FinanciamentoImobiliario";
 import FinanciamentoConstrucao from "./pages/FinanciamentoConstrucao";
+import SimuladorFinanciamento from "./pages/SimuladorFinanciamento";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -40,6 +41,10 @@ export default function App() {
           <Route
             path="/financiamento-construcao"
             element={<FinanciamentoConstrucao />}
+          />
+          <Route
+            path="/simulador-financiamento"
+            element={<SimuladorFinanciamento />}
           />
         </Routes>
       </main>

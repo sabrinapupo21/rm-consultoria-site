@@ -1,5 +1,7 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
+import { SIMULADOR_PAGINA } from "../config/links";
 const WHATSAPP = "https://wa.me/5518996836060";
 
 export default function FinanciamentoConstrucao() {
@@ -104,6 +106,13 @@ export default function FinanciamentoConstrucao() {
                   Falar sobre minha construção →
                 </span>
               </a>
+              <Link
+                to={SIMULADOR_PAGINA}
+                className="btn-lift"
+                style={btnSimularHero}
+              >
+                Simular meu financiamento
+              </Link>
             </div>
 
             <div
@@ -621,4 +630,21 @@ const btnPrimaryLarge: React.CSSProperties = {
   fontSize: 15, // Reduz 1px na fonte no mobile para caber em 2 linhas
   whiteSpace: "normal",
   textAlign: "center",
+};
+
+const btnSimularHero: React.CSSProperties = {
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  backgroundColor: "transparent",
+  color: "#ffffff",
+  fontFamily: "Inter, sans-serif",
+  fontWeight: 500,
+  fontSize: 16,
+  textDecoration: "none",
+  padding: "13px 26px",
+  borderRadius: 8,
+  border: "1.5px solid rgba(255,255,255,0.45)",
+  whiteSpace: "nowrap",
+  maxWidth: "100%",
 };

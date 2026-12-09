@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import fotoRenata from "../assets/photos/fotoRenata.png";
 import SEO from "../components/SEO";
+import { SIMULADOR_PAGINA } from "../config/links";
 import Carousel from "../components/Carousel";
 const WHATSAPP = "https://wa.me/5518996836060";
 
@@ -134,6 +135,13 @@ export default function Home() {
                   </svg>
                   Falar com a RM →
                 </a>
+              <Link
+                to={SIMULADOR_PAGINA}
+                className="btn-lift"
+                style={btnSimularHero}
+              >
+                Simular meu financiamento
+              </Link>
               </div>
             </div>
 
@@ -1381,4 +1389,21 @@ const bodyText: React.CSSProperties = {
   fontSize: 17,
   color: "#4b5563",
   lineHeight: 1.7,
+};
+
+const btnSimularHero: React.CSSProperties = {
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  backgroundColor: "transparent",
+  color: "#ffffff",
+  fontFamily: "Inter, sans-serif",
+  fontWeight: 500,
+  fontSize: 16,
+  textDecoration: "none",
+  padding: "13px 26px",
+  borderRadius: 8,
+  border: "1.5px solid rgba(255,255,255,0.45)",
+  whiteSpace: "nowrap",
+  maxWidth: "100%",
 };

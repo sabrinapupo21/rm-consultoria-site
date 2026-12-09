@@ -76,6 +76,9 @@ export default function Footer() {
             <Link to="/financiamento-construcao" style={footerLink}>
               Financiamento para Construção
             </Link>
+            <Link to="/simulador-financiamento" style={footerLink}>
+              Simular financiamento
+            </Link>
           </nav>
         </div>
 

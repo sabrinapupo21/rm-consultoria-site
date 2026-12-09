@@ -11,6 +11,7 @@ const navLinks = [
   { label: "Financiamento", to: "/financiamento-imobiliario" },
   { label: "Construção", to: "/financiamento-construcao" },
   { label: "Sobre a RM", to: "/sobre-a-rm" },
+  { label: "Simulação", to: "/simulador-financiamento" },
 ];
 
 export default function Header() {
@@ -221,7 +222,7 @@ export default function Header() {
       )}
 
       <style>{`
-        @media (max-width: 768px) {
+        @media (max-width: 1080px) {
           .hidden-mobile {
             display: none !important;
           }
