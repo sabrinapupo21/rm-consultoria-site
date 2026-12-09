@@ -122,7 +122,7 @@ export default function SimuladorFinanciamento() {
               condições do banco.
             </p>
 
-            <a href={SIMULADOR_FORM_URL} className="btn-lift" style={btnSimular}>
+            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
               Fazer minha simulação →
             </a>
 
@@ -191,7 +191,7 @@ export default function SimuladorFinanciamento() {
           </div>
 
           <div style={{ textAlign: "center", marginTop: 48 }}>
-            <a href={SIMULADOR_FORM_URL} className="btn-lift" style={btnSimular}>
+            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
               Fazer minha simulação →
             </a>
           </div>
@@ -240,7 +240,7 @@ export default function SimuladorFinanciamento() {
           >
             A simulação é gratuita e leva poucos minutos.
           </p>
-          <a href={SIMULADOR_FORM_URL} className="btn-lift" style={btnSimular}>
+          <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
             Fazer minha simulação →
           </a>
         </div>
