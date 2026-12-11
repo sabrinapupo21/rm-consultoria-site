@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { btnWhatsApp, btnAmber, linhaBotoes, botaoNaLinha } from "../styles/botoes";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import { SIMULADOR_PAGINA } from "../config/links";
@@ -73,12 +74,13 @@ export default function FinanciamentoConstrucao() {
                 Da planta à entrega das chaves.
               </p>
 
+              <div style={linhaBotoes}>
               <a
                 href={WHATSAPP}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-lift"
-                style={btnPrimary}
+                className="btn-lift btn-cta"
+                style={{ ...btnWhatsApp, ...botaoNaLinha }}
               >
                 <svg
                   width="28"
@@ -102,17 +104,16 @@ export default function FinanciamentoConstrucao() {
                     fill="currentColor"
                   />
                 </svg>
-                <span style={{ whiteSpace: "nowrap" }}>
-                  Falar sobre minha construção →
-                </span>
+                Falar sobre minha construção →
               </a>
               <Link
                 to={SIMULADOR_PAGINA}
-                className="btn-lift"
-                style={btnSimularHero}
+                className="btn-lift btn-cta"
+                style={{ ...btnAmber, ...botaoNaLinha }}
               >
                 Simular meu financiamento
               </Link>
+              </div>
             </div>
 
             <div
@@ -465,8 +466,8 @@ export default function FinanciamentoConstrucao() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lift"
-            style={btnPrimaryLarge}
+            className="btn-lift btn-cta"
+            style={btnWhatsApp}
           >
             <svg
               width="28"
@@ -490,10 +491,7 @@ export default function FinanciamentoConstrucao() {
                 fill="currentColor"
               />
             </svg>
-            <span>
-              Conversar sobre financiamento{" "}
-              <span style={{ whiteSpace: "nowrap" }}>de construção →</span>
-            </span>
+            Conversar sobre minha obra →
           </a>
         </div>
       </section>
@@ -601,50 +599,5 @@ const sectionH2: React.CSSProperties = {
   lineHeight: 1.15,
   letterSpacing: "-0.5px",
 };
-const btnPrimary: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 12,
-  backgroundColor: "#25D366",
-  color: "#FFFFFF",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "14px 20px",
-  borderRadius: 8,
-  border: "none",
-  cursor: "pointer",
-  boxShadow: "0 2px 5px rgba(0, 0, 0, 0.2)",
-  transition: "background-color 0.2s ease, transform 0.1s ease",
-  boxSizing: "border-box",
-  maxWidth: "100%",
-};
 
-const btnPrimaryLarge: React.CSSProperties = {
-  ...btnPrimary,
-  width: "100%", // Força ocupar a largura inteira disponível
-  maxWidth: "100%",
-  padding: "14px 12px", // Encolhe o padding lateral para dar espaço ao texto
-  fontSize: 15, // Reduz 1px na fonte no mobile para caber em 2 linhas
-  whiteSpace: "normal",
-  textAlign: "center",
-};
 
-const btnSimularHero: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  backgroundColor: "transparent",
-  color: "#ffffff",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "13px 26px",
-  borderRadius: 8,
-  border: "1.5px solid rgba(255,255,255,0.45)",
-  whiteSpace: "nowrap",
-  maxWidth: "100%",
-};

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { btnWhatsApp } from "../styles/botoes";
 import SEO from "../components/SEO";
 const WHATSAPP_CONSORCIO = "https://wa.me/5518996836060";
 
@@ -77,8 +78,8 @@ export default function Consorcio() {
                   href={WHATSAPP_CONSORCIO}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-lift"
-                  style={btnPrimary}
+                  className="btn-lift btn-cta"
+                  style={btnWhatsApp}
                 >
                   {" "}
                   <svg
@@ -662,8 +663,8 @@ export default function Consorcio() {
             href={WHATSAPP_CONSORCIO}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lift"
-            style={btnPrimary}
+            className="btn-lift btn-cta"
+            style={btnWhatsApp}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
               {/* Balão externo - só contorno, sem preenchimento */}
@@ -794,24 +795,4 @@ const sectionH2: React.CSSProperties = {
   color: "#111827",
   lineHeight: 1.15,
   letterSpacing: "-0.5px",
-};
-const btnPrimary: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 8,
-  backgroundColor: "#25D366", // verde oficial do WhatsApp
-  color: "#FFFFFF",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "14px 28px",
-  borderRadius: 8,
-  border: "none",
-  cursor: "pointer",
-  boxShadow: "0 2px 5px rgba(0, 0, 0, 0.2)",
-  transition: "background-color 0.2s ease, transform 0.1s ease",
-  whiteSpace: "nowrap",
-  maxWidth: "100%",
 };

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { btnWhatsApp, btnAmber, linhaBotoes, botaoNaLinha } from "../styles/botoes";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import { SIMULADOR_PAGINA } from "../config/links";
@@ -64,13 +65,13 @@ export default function FinanciamentoImobiliario() {
               acompanhamento em todas as etapas até a aprovação.
             </p>
 
-            <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
+            <div style={linhaBotoes}>
               <a
                 href={WHATSAPP}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-lift"
-                style={btnPrimary}
+                className="btn-lift btn-cta"
+                style={{ ...btnWhatsApp, ...botaoNaLinha }}
               >
                 <svg
                   width="28"
@@ -97,8 +98,8 @@ export default function FinanciamentoImobiliario() {
               </a>
               <Link
                 to={SIMULADOR_PAGINA}
-                className="btn-lift"
-                style={btnSimularHero}
+                className="btn-lift btn-cta"
+                style={{ ...btnAmber, ...botaoNaLinha }}
               >
                 Simular meu financiamento
               </Link>
@@ -379,8 +380,8 @@ export default function FinanciamentoImobiliario() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lift"
-            style={btnPrimary}
+            className="btn-lift btn-cta"
+            style={btnWhatsApp}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
               {/* Balão externo - só contorno, sem preenchimento */}
@@ -398,7 +399,7 @@ export default function FinanciamentoImobiliario() {
                 fill="currentColor"
               />
             </svg>
-            Falar com a RM sobre financiamento →
+            Falar com a RM →
           </a>
         </div>
       </section>
@@ -507,40 +508,4 @@ const sectionH2: React.CSSProperties = {
   letterSpacing: "-0.5px",
 };
 
-const btnPrimary: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 8,
-  backgroundColor: "#25D366", // verde oficial do WhatsApp
-  color: "#FFFFFF",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "14px 28px",
-  borderRadius: 8,
-  border: "none",
-  cursor: "pointer",
-  boxShadow: "0 2px 5px rgba(0, 0, 0, 0.2)",
-  transition: "background-color 0.2s ease, transform 0.1s ease",
-  whiteSpace: "nowrap",
-  maxWidth: "100%",
-};
 
-const btnSimularHero: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  backgroundColor: "transparent",
-  color: "#ffffff",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "13px 26px",
-  borderRadius: 8,
-  border: "1.5px solid rgba(255,255,255,0.45)",
-  whiteSpace: "nowrap",
-  maxWidth: "100%",
-};

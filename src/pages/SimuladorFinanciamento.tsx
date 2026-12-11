@@ -1,4 +1,5 @@
 import React from "react";
+import { btnAmber } from "../styles/botoes";
 import SEO from "../components/SEO";
 import { SIMULADOR_FORM_URL } from "../config/links";
 
@@ -122,7 +123,7 @@ export default function SimuladorFinanciamento() {
               condições do banco.
             </p>
 
-            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
+            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift btn-cta" style={btnAmber}>
               Fazer minha simulação →
             </a>
 
@@ -191,7 +192,7 @@ export default function SimuladorFinanciamento() {
           </div>
 
           <div style={{ textAlign: "center", marginTop: 48 }}>
-            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
+            <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift btn-cta" style={btnAmber}>
               Fazer minha simulação →
             </a>
           </div>
@@ -240,7 +241,7 @@ export default function SimuladorFinanciamento() {
           >
             A simulação é gratuita e leva poucos minutos.
           </p>
-          <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift" style={btnSimular}>
+          <a href={SIMULADOR_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-lift btn-cta" style={btnAmber}>
             Fazer minha simulação →
           </a>
         </div>
@@ -251,21 +252,6 @@ export default function SimuladorFinanciamento() {
 
 // ── Estilos ──
 
-const btnSimular: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  backgroundColor: "#C9974B",
-  color: "#0F1B33",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 700,
-  fontSize: 17,
-  textDecoration: "none",
-  padding: "16px 32px",
-  borderRadius: 8,
-  boxShadow: "0 8px 24px rgba(201,151,75,0.3)",
-  maxWidth: "100%",
-};
 
 const selo: React.CSSProperties = {
   display: "inline-block",

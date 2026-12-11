@@ -1,4 +1,5 @@
 import React from "react";
+import { btnWhatsApp, btnAmber, linhaBotoes, botaoNaLinha } from "../styles/botoes";
 import { Link } from "react-router-dom";
 import fotoRenata from "../assets/photos/fotoRenata.png";
 import SEO from "../components/SEO";
@@ -104,13 +105,13 @@ export default function Home() {
                 Atendimento em todo o Brasil.
               </p>
 
-              <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
+              <div style={linhaBotoes}>
                 <a
                   href={WHATSAPP}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-lift"
-                  style={{ ...btnPrimary, flex: "1 1 240px" }}
+                  className="btn-lift btn-cta"
+                  style={{ ...btnWhatsApp, ...botaoNaLinha }}
                 >
                   <svg
                     width="28"
@@ -137,8 +138,8 @@ export default function Home() {
                 </a>
                 <Link
                   to={SIMULADOR_PAGINA}
-                  className="btn-lift"
-                  style={{ ...btnAmber, flex: "1 1 240px", minHeight: 56, fontSize: 16 }}
+                  className="btn-lift btn-cta"
+                  style={{ ...btnAmber, ...botaoNaLinha }}
                 >
                   Simular meu financiamento
                 </Link>
@@ -285,8 +286,8 @@ export default function Home() {
               href={WHATSAPP}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-lift"
-              style={btnPrimary}
+              className="btn-lift btn-cta"
+              style={btnWhatsApp}
             >
               <svg
                 width="28"
@@ -419,7 +420,7 @@ export default function Home() {
 
             <Link
               to="/consorcio-imobiliario"
-              className="btn-lift"
+              className="btn-lift btn-cta"
               style={btnAmber}
             >
               Conhecer consórcio →
@@ -559,7 +560,7 @@ export default function Home() {
             >
               <Link
                 to="/financiamento-imobiliario"
-                className="btn-lift"
+                className="btn-lift btn-cta"
                 style={btnAmber}
               >
                 Conhecer financiamento →
@@ -611,7 +612,7 @@ export default function Home() {
             <div style={{ marginTop: 32 }}>
               <Link
                 to="/financiamento-construcao"
-                className="btn-lift"
+                className="btn-lift btn-cta"
                 style={btnAmber}
               >
                 Financiamento para construção →
@@ -684,8 +685,8 @@ export default function Home() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lift"
-            style={btnPrimary}
+            className="btn-lift btn-cta"
+            style={btnWhatsApp}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
               {/* Balão externo - só contorno, sem preenchimento */}
@@ -909,8 +910,8 @@ export default function Home() {
               href={WHATSAPP}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-lift"
-              style={btnPrimary}
+              className="btn-lift btn-cta"
+              style={btnWhatsApp}
             >
               <svg
                 width="28"
@@ -1115,8 +1116,8 @@ export default function Home() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-lift"
-            style={btnPrimary}
+            className="btn-lift btn-cta"
+            style={btnWhatsApp}
           >
             <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
               {/* Balão externo - só contorno, sem preenchimento */}
@@ -1340,42 +1341,7 @@ function FaqList({ items }: { items: { q: string; a: string }[] }) {
   );
 }
 
-const btnPrimary: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 8,
-  backgroundColor: "#25D366", // verde oficial do WhatsApp
-  color: "#FFFFFF",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "14px 28px",
-  borderRadius: 8,
-  border: "none",
-  cursor: "pointer",
-  boxShadow: "0 2px 5px rgba(0, 0, 0, 0.2)",
-  transition: "background-color 0.2s ease, transform 0.1s ease",
-  whiteSpace: "nowrap",
-  maxWidth: "100%",
-};
 
-const btnAmber: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  textAlign: "center",
-  backgroundColor: "#C9974B",
-  color: "#0F1B33",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 600,
-  fontSize: 15,
-  textDecoration: "none",
-  padding: "13px 26px",
-  borderRadius: 8,
-  transition: "background-color 0.2s",
-};
 
 const sectionH2: React.CSSProperties = {
   fontFamily: "Fraunces, serif",

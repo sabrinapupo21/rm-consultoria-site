@@ -1,4 +1,5 @@
 import React from "react";
+import { btnWhatsApp } from "../styles/botoes";
 import SEO from "../components/SEO";
 /* ── DADOS: troque o que estiver em [COLCHETES] pelos dados reais ── */
 const WHATSAPP_NUMBER = "5518996836060";
@@ -219,11 +220,11 @@ export default function SobreRM() {
               </ContatoItem>
 
               <a
-                className="rm-cta btn-lift"
+                className="rm-cta btn-lift btn-cta"
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ ...btnPrimary, marginTop: "auto" }}
+                style={{ ...btnWhatsApp, marginTop: "auto" }}
               >
                 <svg
                   width="28"
@@ -244,7 +245,7 @@ export default function SobreRM() {
                     fill="currentColor"
                   />
                 </svg>
-                Falar com a RM no WhatsApp
+                Falar com a RM →
               </a>
             </div>
 
@@ -406,22 +407,3 @@ const linkDark: React.CSSProperties = {
   fontWeight: 500,
 };
 
-const btnPrimary: React.CSSProperties = {
-  display: "inline-flex",
-  alignItems: "center",
-  justifyContent: "center",
-  gap: 8,
-  backgroundColor: "#25D366",
-  color: "#FFFFFF",
-  fontFamily: "Inter, sans-serif",
-  fontWeight: 500,
-  fontSize: 16,
-  textDecoration: "none",
-  padding: "14px 28px",
-  borderRadius: 8,
-  border: "none",
-  cursor: "pointer",
-  boxShadow: "0 2px 5px rgba(0, 0, 0, 0.2)",
-  transition: "background-color 0.2s ease, transform 0.1s ease",
-  maxWidth: "100%",
-};
