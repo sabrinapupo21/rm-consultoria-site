@@ -135,13 +135,13 @@ export default function Home() {
                   </svg>
                   Falar com a RM →
                 </a>
-              <Link
-                to={SIMULADOR_PAGINA}
-                className="btn-lift"
-                style={btnSimularHero}
-              >
-                Simular meu financiamento
-              </Link>
+                <Link
+                  to={SIMULADOR_PAGINA}
+                  className="btn-lift"
+                  style={btnAmber}
+                >
+                  Simular meu financiamento
+                </Link>
               </div>
             </div>
 
