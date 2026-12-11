@@ -110,7 +110,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-lift"
-                  style={btnPrimary}
+                  style={{ ...btnPrimary, flex: "1 1 240px" }}
                 >
                   <svg
                     width="28"
@@ -138,7 +138,7 @@ export default function Home() {
                 <Link
                   to={SIMULADOR_PAGINA}
                   className="btn-lift"
-                  style={btnAmber}
+                  style={{ ...btnAmber, flex: "1 1 240px", minHeight: 56, fontSize: 16 }}
                 >
                   Simular meu financiamento
                 </Link>
@@ -614,7 +614,7 @@ export default function Home() {
                 className="btn-lift"
                 style={btnAmber}
               >
-                Conhecer financiamento para construção →
+                Financiamento para construção →
               </Link>
             </div>
           </div>
@@ -1362,7 +1362,10 @@ const btnPrimary: React.CSSProperties = {
 };
 
 const btnAmber: React.CSSProperties = {
-  display: "inline-block",
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  textAlign: "center",
   backgroundColor: "#C9974B",
   color: "#0F1B33",
   fontFamily: "Inter, sans-serif",
