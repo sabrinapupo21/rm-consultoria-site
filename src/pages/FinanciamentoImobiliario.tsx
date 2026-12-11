@@ -94,7 +94,7 @@ export default function FinanciamentoImobiliario() {
                     fill="currentColor"
                   />
                 </svg>
-                Simular financiamento →
+                Falar com a RM →
               </a>
               <Link
                 to={SIMULADOR_PAGINA}
